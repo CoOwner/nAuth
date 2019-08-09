@@ -1,0 +1,4 @@
+name: "nAuth"
+version: "1.0"
+author: "NoksDev"
+main: "us.noksdev.auth.nAuth"

@@ -1,0 +1,13 @@
+us/centile/auth/profile/tasks/SendEmailTask.class
+us/centile/auth/util/file/ConfigFile.class
+us/centile/auth/profile/tasks/ServerDisconnectTask.class
+us/centile/auth/profile/command/ProfileRegisterCommand.class
+us/centile/auth/profile/tasks/ServerConnectTask.class
+us/centile/auth/profile/tasks/SendEmailTask$1.class
+us/centile/auth/util/database/AuthDatabase.class
+us/centile/auth/profile/tasks/LoadPlayerTask.class
+us/centile/auth/profile/ProfileListeners.class
+us/centile/auth/nAuth.class
+us/centile/auth/profile/Profile.class
+us/centile/auth/profile/tasks/RemovePlayerTask.class
+us/centile/auth/util/DateUtil.class

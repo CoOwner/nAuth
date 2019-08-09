@@ -1,0 +1,13 @@
+DATABASE:
+  MONGO:
+    HOST: "127.0.0.1"
+    PORT: 27017
+    AUTHENTICATION:
+      ENABLED: FALSE
+      DATABASE: "website"
+      USER: "user"
+      PASSWORD: "password"
+SMTP:
+  HOST: "mail.privateemail.com"
+  USER: "support@centilehcf.com"
+  PASSWORD: "password"
