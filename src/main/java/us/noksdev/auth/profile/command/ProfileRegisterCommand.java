@@ -16,7 +16,7 @@ import java.util.*;
 
 public class ProfileRegisterCommand extends Command {
 
-    private Map<UUID, Long> cooldown = new HashMap<>();
+    private final Map<UUID, Long> cooldown = new HashMap<>();
 
     public ProfileRegisterCommand() {
         super("register");
