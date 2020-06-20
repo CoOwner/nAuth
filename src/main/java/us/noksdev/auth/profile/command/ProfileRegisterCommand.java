@@ -66,7 +66,7 @@ public class ProfileRegisterCommand extends Command {
         profile.save();
 
         nAuth.getInstance().getProxy().getScheduler().runAsync(nAuth.getInstance(), new SendEmailTask(email, profile.getConfirmationId(), profile));
-        player.sendMessage(ChatColor.DARK_PURPLE + "Please check your email at " + ChatColor.LIGHT_PURPLE + email + ChatColor.DARK_PURPLE + " to complete your registration.");
+        player.sendMessage(ChatColor.GREEN + "Please check your email at " + ChatColor.DARK_GREEN + email + ChatColor.GREEN + " to complete your registration.");
     }
 
     private boolean isValidEmailAddress(String email) {

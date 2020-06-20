@@ -6,6 +6,7 @@ import com.maxmind.geoip.LookupService;
 
 import net.md_5.bungee.api.plugin.Plugin;
 import us.noksdev.auth.profile.ProfileListeners;
+import us.noksdev.auth.profile.command.ProfileRegisterCommand;
 import us.noksdev.auth.util.database.AuthDatabase;
 import us.noksdev.auth.util.file.ConfigFile;
 
@@ -63,6 +64,6 @@ public class nAuth extends Plugin {
 	}
 
 	private void setupCommands() {
-		// this.getProxy().getPluginManager().registerCommand(this, new ProfileRegisterCommand());
+		 this.getProxy().getPluginManager().registerCommand(this, new ProfileRegisterCommand());
 	}
 }

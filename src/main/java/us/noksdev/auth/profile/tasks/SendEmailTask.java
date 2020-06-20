@@ -46,13 +46,13 @@ public class SendEmailTask implements Runnable {
 
         try {
             MimeMessage message = new MimeMessage(session);
-            message.setFrom(new InternetAddress(USERNAME, "SanePvP Network"));
+            message.setFrom(new InternetAddress(USERNAME, "Hyzeria Network"));
             message.addRecipient(Message.RecipientType.TO, new InternetAddress(email));
             message.setSubject("Registration - Confirmation");
             message.setText("Thank you for registering! In order to complete your registration you must verify your email.\n" +
-                    "Please click on the following link to finish the registration process:\nhttps://sanepvp.com/confirm/" + link + "\n\n" +
+                    "Please click on the following link to finish the registration process:\nhttps://hyzeria.com/confirm/" + link + "\n\n" +
                     "Thanks,\n" +
-                    "SanePvP Network Team");
+                    "OrbitGames Team");
 
             Transport.send(message);
             profile.save();
